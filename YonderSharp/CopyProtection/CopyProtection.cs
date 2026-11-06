@@ -17,8 +17,8 @@ namespace YonderSharp.CopyProtection
             "8e6e644b116b2354", //??
             "2b6ceb3ab6718b73",  //my current smartphone
             "7da7155cb5fc4711", //my amazon tablet
-            "735ed7159ccc665a" //my current smartphone too?!?!
-
+            "735ed7159ccc665a", //my current smartphone too?!?!
+            "cf022459b921d589" //my google pixel 8
         };
 
         private static bool hasDeveloperMachineRun;
