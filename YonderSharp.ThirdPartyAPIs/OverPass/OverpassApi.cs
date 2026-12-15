@@ -210,12 +210,22 @@ namespace YonderSharp.ThirdPartyAPIs.OverPass
             {
                 using (var wb = new WebClient())
                 {
+                    // Overpass servers rate-limit (HTTP 429) requests without a meaningful User-Agent
+                    wb.Headers[HttpRequestHeader.UserAgent] = "YonderSharp/1.0";
                     var postBody = query;
                     Uri url = GetOverpassURL();
                     lastLoadedResult = wb.UploadString(url, postBody);
 
+                    // Overpass reports server-side errors as an HTML page with HTTP 200; never cache those
+                    if (lastLoadedResult.TrimStart().StartsWith("<"))
+                    {
+                        lastLoadedResult = null;
+                        return string.Empty;
+                    }
+
                     if (_useFileCaching)
                     {
+                        Directory.CreateDirectory(_pathToCacheFolder);
                         File.WriteAllText(totalPath, lastLoadedResult);
                     }
 
