@@ -42,9 +42,6 @@
                     <ColumnDefinition Width="Auto"/>
                     <ColumnDefinition Width="*"/>
                 </Grid.ColumnDefinitions>
-                <Grid.RowDefinitions>
-
-                </Grid.RowDefinitions>
             </Grid>
         </ScrollViewer>
 
