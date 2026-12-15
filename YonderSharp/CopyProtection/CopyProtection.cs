@@ -11,14 +11,15 @@ namespace YonderSharp.CopyProtection
     {
         private static string[] developerIds = new[] {
             "0781607453387f55", //??
-            "DESKTOP-VBKF9PE",  //PC
+            "DESKTOP-DO6N4U5",  //PC
              "CAA-LEGION",      //Laptop
             "be6abc1efa0463e7", //??
             "8e6e644b116b2354", //??
-            "2b6ceb3ab6718b73",  //my current smartphone
+            "2b6ceb3ab6718b73",  //my old smartphone
             "7da7155cb5fc4711", //my amazon tablet
-            "735ed7159ccc665a", //my current smartphone too?!?!
-            "cf022459b921d589" //my google pixel 8
+            "735ed7159ccc665a", //my old smartphone too?!?!
+            "eafe89b8f3bcc031", //my pixel 8?!
+            "cf022459b921d589" //my google pixel 8?!
         };
 
         private static bool hasDeveloperMachineRun;
